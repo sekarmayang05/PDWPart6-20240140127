@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: #121212; 
+    color: #f5e6c8;
+}
+
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 60px;
+    letter-spacing: 5px;
+    color: #f2b705;
+    margin: 0;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding-bottom: 50px;
+}
+
+
+.grid-layout {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center; 
+}
+
+.card {
+    background: #1a1a1a;
+    border: 1px solid rgba(242, 183, 5, 0.2);
+    border-radius: 20px;
+    padding: 20px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #f2b705;
+}
+
+.img-container {
+    width: 100%;
+    aspect-ratio: 1/1;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.cover-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+h2 {
+    font-family: 'Bebas Neue';
+    color: #f2b705;
+    font-size: 24px;
+    margin: 10px 0;
+}
+
+.deskripsi {
+    font-size: 0.85rem;
+    color: #bbb;
+    margin-bottom: 20px;
+    min-height: 60px;
+}
+
+.play-btn {
+    margin-top: auto;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #f2b705;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}

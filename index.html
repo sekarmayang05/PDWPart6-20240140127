@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Album Perunggu - Music Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="hero">
+        <h1>PERUNGGU</h1>
+        <p class="tagline">Grup musik rock alternatif asal Indonesia beranggotakan Adam Adenan, Ildo Hasman, dan Maul Ibrahim.</p>
+    </header>
+
+    <main class="container">
+        <div class="grid-layout">
+            
+            <section class="card">
+                <div class="img-container"><img src="33x.jpg" class="cover-img"></div>
+                <h2>33x</h2>
+                <div class="deskripsi">Lagu rock reflektif yang menjadi pengingat spiritual di tengah hiruk-pikuk kehidupan urban. Mengajak pendengar merenung dan beristirahat sejenak.</div>
+                <button class="play-btn" onclick="togglePlay('audio1', this)">
+                    <span class="icon">▶</span> <span class="text">Putar Lagu</span>
+                </button>
+                <audio id="audio1" src="Perunggu - 33x (Video Lirik) [cUnYmncAvP4].mp3"></audio>
+            </section>
+
+            <section class="card">
+                <div class="img-container"><img src="ini-abadi.png" class="cover-img"></div>
+                <h2>Ini Abadi</h2>
+                <div class="deskripsi">Mengangkat tema LDR, kerinduan mendalam, dan komitmen untuk bertahan. Menjadi lagu motivasi bagi para pejuang jarak jauh.</div>
+                <button class="play-btn" onclick="togglePlay('audio2', this)">
+                    <span class="icon">▶</span> <span class="text">Putar Lagu</span>
+                </button>
+                <audio id="audio2" src="Perunggu - Ini Abadi (Video Lirik) [qQDaxjLR...].mp3"></audio>
+            </section>
+
+            <section class="card">
+                <div class="img-container"><img src="gemilang.jpg" class="cover-img"></div>
+                <h2>Gemilang</h2>
+                <div class="deskripsi">Menggambarkan perjuangan tulus seorang anak dalam memenuhi harapan keluarga. Merayakan setiap progres kecil dan ketekunan hidup.</div>
+                <button class="play-btn" onclick="togglePlay('audio3', this)">
+                    <span class="icon">▶</span> <span class="text">Putar Lagu</span>
+                </button>
+                <audio id="audio3" src="Perunggu - Gemilang (Official Lyric Video) [y...].mp3"></audio>
+            </section>
+
+            <section class="card">
+                <div class="img-container"><img src="pikiran.jpg" class="cover-img"></div>
+                <h2>Pikiran Yang Matang</h2>
+                <div class="deskripsi">Tentang detox media sosial dan menjaga kesehatan mental. Mengajak fokus pada hal nyata dan menemukan ketenangan batin.</div>
+                <button class="play-btn" onclick="togglePlay('audio4', this)">
+                    <span class="icon">▶</span> <span class="text">Putar Lagu</span>
+                </button>
+                <audio id="audio4" src="Perunggu - Pikiran Yang Matang Official Lyri....mp3"></audio>
+            </section>
+
+            <section class="card">
+                <div class="img-container"><img src="kalibata 2012.png" class="cover-img"></div>
+                <h2>Kalibata, 2012</h2>
+                <div class="deskripsi" >Bercerita tentang duka dan kerinduan mendalam terhadap sosok ayah. Sebuah penghormatan manis atas pengorbanan orang tua.></div>
+                <button class="play-btn" onclick="togglePlay('audio5', this)">
+                    <span class="icon">▶</span> <span class="text">Putar Lagu</span>
+                </button>
+                <audio id="audio5" src="perunggu-kalibata-2012.m4a"></audio>
+            </section>
+
+        </div>
+    </main>
+
+    <script src="CH.js"></script>
+</body>
+</html>
